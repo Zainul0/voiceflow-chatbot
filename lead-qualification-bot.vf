@@ -1,0 +1,1294 @@
+{
+  "version": {
+    "name": "Initial Version",
+    "topics": [
+      {
+        "sourceID": "3856b293aacc26866b9e06b5",
+        "type": "DIAGRAM"
+      }
+    ],
+    "_version": 5,
+    "creatorID": 1,
+    "prototype": {
+      "type": "chat",
+      "data": {
+        "name": "Lead Qualification Chatbot",
+        "locales": [
+          "en-US"
+        ]
+      },
+      "model": {
+        "intents": [],
+        "slots": []
+      },
+      "context": {
+        "stack": [
+          {
+            "diagramID": "3856b293aacc26866b9e06b5",
+            "storage": {},
+            "variables": {}
+          }
+        ],
+        "variables": {}
+      },
+      "surveyorContext": {
+        "slotsMap": {},
+        "platform": "webchat",
+        "products": {},
+        "extraSlots": [],
+        "interfaces": [],
+        "permissions": [],
+        "extraIntents": [],
+        "usedEventsSet": [],
+        "usedIntentsSet": [],
+        "goToIntentsSet": [],
+        "usedFunctionsMap": {}
+      },
+      "settings": {},
+      "platform": "webchat"
+    },
+    "variables": [
+      "lead_name",
+      "lead_email",
+      "lead_phone",
+      "lead_company",
+      "lead_service",
+      "lead_budget",
+      "appt_time",
+      "user_question",
+      "calendar_event_id",
+      "sessions",
+      "user_id",
+      "timestamp",
+      "platform",
+      "locale"
+    ],
+    "components": [],
+    "manualSave": false,
+    "platformData": {
+      "slots": [],
+      "intents": [
+        {
+          "key": "VF.YES",
+          "name": "VF.YES",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        },
+        {
+          "key": "VF.NO",
+          "name": "VF.NO",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        },
+        {
+          "key": "None",
+          "name": "None",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        }
+      ],
+      "settings": {
+        "restart": true,
+        "repeat": 100,
+        "locales": [
+          "en-US"
+        ]
+      },
+      "publishing": {
+        "avatar": "https://cdn.voiceflow.com/assets/logo.png",
+        "color": "#5b3af5",
+        "description": "I qualify leads and book appointments.",
+        "feedback": false,
+        "image": "https://cdn.voiceflow.com/assets/logo.png",
+        "persistence": "localStorage",
+        "position": "right",
+        "spacing": {
+          "side": 24,
+          "bottom": 24
+        },
+        "title": "Lead Qualification Assistant",
+        "watermark": true
+      },
+      "platform": "webchat"
+    },
+    "canvasTemplates": [],
+    "autoSaveFromRestore": false,
+    "_id": "16f51657d31cf06bc9b22a2c",
+    "domains": [
+      {
+        "id": "ecc0c1c4d0d8fa379ed8c388",
+        "name": "Home",
+        "live": true,
+        "topicIDs": [
+          "3856b293aacc26866b9e06b5"
+        ],
+        "rootDiagramID": "3856b293aacc26866b9e06b5",
+        "updatedBy": 1,
+        "updatedAt": "2026-05-08T10:45:04.169Z"
+      }
+    ],
+    "projectID": "579df5b62e75c2dfb2a5ca97",
+    "rootDiagramID": "3856b293aacc26866b9e06b5",
+    "templateDiagramID": "99729af62573f3388bcd8fe3"
+  },
+  "diagrams": {
+    "3856b293aacc26866b9e06b5": {
+      "name": "ROOT",
+      "type": "TOPIC",
+      "zoom": 75,
+      "nodes": {
+        "0660306661fc06fc2a2a76f6": {
+          "type": "start",
+          "nodeID": "0660306661fc06fc2a2a76f6",
+          "coords": [
+            0,
+            0
+          ],
+          "data": {
+            "name": "Start",
+            "color": "#43494E",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "5d3776e0f93edc6de6251ccc",
+                  "type": "next",
+                  "target": "6f7fce4a8a87d03fc0145cbf"
+                }
+              },
+              "dynamic": []
+            },
+            "steps": []
+          }
+        },
+        "6f1359eb5ac077347942ce5a": {
+          "type": "text",
+          "nodeID": "6f1359eb5ac077347942ce5a",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "5f335afd14b58c3ddda94de3",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "👋 Hi there! I'm your virtual assistant. I can answer your questions or help you book an appointment with our team."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "ab3837c818307732302bdee9",
+                  "type": "next",
+                  "target": "0c2d61faa80e60329d6dbb14"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "6f7fce4a8a87d03fc0145cbf": {
+          "type": "block",
+          "nodeID": "6f7fce4a8a87d03fc0145cbf",
+          "coords": [
+            320,
+            0
+          ],
+          "data": {
+            "name": "Welcome",
+            "color": "#5b3af5",
+            "steps": [
+              "6f1359eb5ac077347942ce5a"
+            ]
+          }
+        },
+        "ead9a39db6d36ffbe07634ed": {
+          "type": "buttons",
+          "nodeID": "ead9a39db6d36ffbe07634ed",
+          "data": {
+            "name": "Buttons",
+            "noMatch": null,
+            "noReply": null,
+            "intentScope": "GLOBAL",
+            "buttons": [
+              {
+                "id": "ad3a7dfece69d096d2b5aa15",
+                "name": "💬 Ask a Question",
+                "actions": []
+              },
+              {
+                "id": "e669ddf46dabf7f5acc86c28",
+                "name": "📅 Book an Appointment",
+                "actions": []
+              }
+            ],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "else": {
+                  "id": "c219467981e93db74f26956b",
+                  "type": "else",
+                  "target": "ee83fcbe22511ba115a27352"
+                }
+              },
+              "dynamic": [
+                {
+                  "type": "",
+                  "target": "cd2752d75b22d2420f578993",
+                  "id": "aaec8c5517f481ff3b46dde5"
+                },
+                {
+                  "type": "",
+                  "target": "ee83fcbe22511ba115a27352",
+                  "id": "c9f49aedd2e9b7809a7c1f92"
+                }
+              ]
+            }
+          }
+        },
+        "0c2d61faa80e60329d6dbb14": {
+          "type": "block",
+          "nodeID": "0c2d61faa80e60329d6dbb14",
+          "coords": [
+            640,
+            0
+          ],
+          "data": {
+            "name": "Main Menu",
+            "color": "",
+            "steps": [
+              "ead9a39db6d36ffbe07634ed"
+            ]
+          }
+        },
+        "71b86eaf3f98b1946176943d": {
+          "type": "text",
+          "nodeID": "71b86eaf3f98b1946176943d",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "5d2e98c8ad1aeda84e919c36",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "🤔 Sure! What would you like to know?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "1ecd263141ad0924cbefefdf",
+                  "type": "next",
+                  "target": "348f81e847f019ba8f7d9faa"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "348f81e847f019ba8f7d9faa": {
+          "type": "captureV2",
+          "nodeID": "348f81e847f019ba8f7d9faa",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "user_question"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "111e95f65019a06737f22375",
+                  "type": "next",
+                  "target": "a44d6f45f56672cbd38b6b84"
+                },
+                "else": {
+                  "id": "c69a4ef15e2c781f2b38de8f",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "cd2752d75b22d2420f578993": {
+          "type": "block",
+          "nodeID": "cd2752d75b22d2420f578993",
+          "coords": [
+            960,
+            -400
+          ],
+          "data": {
+            "name": "Ask Question",
+            "color": "",
+            "steps": [
+              "71b86eaf3f98b1946176943d",
+              "348f81e847f019ba8f7d9faa"
+            ]
+          }
+        },
+        "e8eecef0062ffba4d5bce461": {
+          "type": "generative",
+          "nodeID": "e8eecef0062ffba4d5bce461",
+          "data": {
+            "name": "Response AI",
+            "prompt": "The user asked: {{[user_question].user_question}}. Provide a helpful, concise answer.",
+            "system": "You are a helpful sales assistant. Answer questions clearly and professionally. If you don't know the exact answer, suggest they book a call with the team.",
+            "maxTokens": 200,
+            "model": "gpt-3.5-turbo",
+            "temperature": 0.7,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "3524c3a0de5bad5817fb6852",
+                  "type": "next",
+                  "target": "111bcb2f8832f064e4452285"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "a44d6f45f56672cbd38b6b84": {
+          "type": "block",
+          "nodeID": "a44d6f45f56672cbd38b6b84",
+          "coords": [
+            1280,
+            -400
+          ],
+          "data": {
+            "name": "AI Answer",
+            "color": "",
+            "steps": [
+              "e8eecef0062ffba4d5bce461"
+            ]
+          }
+        },
+        "52de6c10dcd597247187e9fe": {
+          "type": "buttons",
+          "nodeID": "52de6c10dcd597247187e9fe",
+          "data": {
+            "name": "Buttons",
+            "noMatch": null,
+            "noReply": null,
+            "intentScope": "GLOBAL",
+            "buttons": [
+              {
+                "id": "d6721b64ba61817eb662114f",
+                "name": "💬 Ask Another Question",
+                "actions": []
+              },
+              {
+                "id": "0a77627b08f8c2872e281d10",
+                "name": "📅 Book an Appointment",
+                "actions": []
+              }
+            ],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "else": {
+                  "id": "773fb10b30e87daa2e4c2ffd",
+                  "type": "else",
+                  "target": "ee83fcbe22511ba115a27352"
+                }
+              },
+              "dynamic": [
+                {
+                  "type": "",
+                  "target": "cd2752d75b22d2420f578993",
+                  "id": "561c4c8dd82996d9898ba05f"
+                },
+                {
+                  "type": "",
+                  "target": "ee83fcbe22511ba115a27352",
+                  "id": "ef304ad6fe1f5e2af650f05e"
+                }
+              ]
+            }
+          }
+        },
+        "111bcb2f8832f064e4452285": {
+          "type": "block",
+          "nodeID": "111bcb2f8832f064e4452285",
+          "coords": [
+            1600,
+            -400
+          ],
+          "data": {
+            "name": "More Help?",
+            "color": "",
+            "steps": [
+              "52de6c10dcd597247187e9fe"
+            ]
+          }
+        },
+        "ff07404f51ebcdd4ffe961c1": {
+          "type": "text",
+          "nodeID": "ff07404f51ebcdd4ffe961c1",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "4ee364d9329ae7cc52e6d2c8",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Great! Let's get you set up. 😊 What's your full name?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "cc173b972505c6212bc35df6",
+                  "type": "next",
+                  "target": "a6b46319174f4c97df8498f8"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "a6b46319174f4c97df8498f8": {
+          "type": "captureV2",
+          "nodeID": "a6b46319174f4c97df8498f8",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_name"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "dc07ced97c79a8571dff5af1",
+                  "type": "next",
+                  "target": "cccaaafc95dfc76751923555"
+                },
+                "else": {
+                  "id": "3e8028909049b88fd2c5c430",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "ee83fcbe22511ba115a27352": {
+          "type": "block",
+          "nodeID": "ee83fcbe22511ba115a27352",
+          "coords": [
+            960,
+            0
+          ],
+          "data": {
+            "name": "Get Name",
+            "color": "",
+            "steps": [
+              "ff07404f51ebcdd4ffe961c1",
+              "a6b46319174f4c97df8498f8"
+            ]
+          }
+        },
+        "cb760cf49e89c86ee69917d5": {
+          "type": "text",
+          "nodeID": "cb760cf49e89c86ee69917d5",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "efc26e061360e1b5ade88b56",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What is your email address?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "6585a23a8a5d5428e9c4755d",
+                  "type": "next",
+                  "target": "616734060afa6d2ace5a70d1"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "616734060afa6d2ace5a70d1": {
+          "type": "captureV2",
+          "nodeID": "616734060afa6d2ace5a70d1",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_email"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "0c4f071f040952ab74d5255e",
+                  "type": "next",
+                  "target": "cb7cc111f26a2e8db8f384f7"
+                },
+                "else": {
+                  "id": "3eb16b182d88713ed0e51a19",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "cccaaafc95dfc76751923555": {
+          "type": "block",
+          "nodeID": "cccaaafc95dfc76751923555",
+          "coords": [
+            1280,
+            0
+          ],
+          "data": {
+            "name": "Get Email",
+            "color": "",
+            "steps": [
+              "cb760cf49e89c86ee69917d5",
+              "616734060afa6d2ace5a70d1"
+            ]
+          }
+        },
+        "0e7dcd536e1fc3078664533a": {
+          "type": "text",
+          "nodeID": "0e7dcd536e1fc3078664533a",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "3a56967ca77a1698545d4525",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What is your phone number?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "f757ca156f14dc74c6f949a4",
+                  "type": "next",
+                  "target": "2df23eca6a670b71e27ef160"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "2df23eca6a670b71e27ef160": {
+          "type": "captureV2",
+          "nodeID": "2df23eca6a670b71e27ef160",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_phone"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "467e2be0d166373d77d397ed",
+                  "type": "next",
+                  "target": "54cb55c4a08b9e498a76f5b4"
+                },
+                "else": {
+                  "id": "cd2940a3b4bdaceb55914136",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "cb7cc111f26a2e8db8f384f7": {
+          "type": "block",
+          "nodeID": "cb7cc111f26a2e8db8f384f7",
+          "coords": [
+            1600,
+            0
+          ],
+          "data": {
+            "name": "Get Phone",
+            "color": "",
+            "steps": [
+              "0e7dcd536e1fc3078664533a",
+              "2df23eca6a670b71e27ef160"
+            ]
+          }
+        },
+        "d7c32e83824dfa259fe20a7f": {
+          "type": "text",
+          "nodeID": "d7c32e83824dfa259fe20a7f",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "636812d48482cadc5f70a56d",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What company or business are you with?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "ccfde43ec9e8abcd9c4f3e50",
+                  "type": "next",
+                  "target": "51a170875b507f2f09ba206e"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "51a170875b507f2f09ba206e": {
+          "type": "captureV2",
+          "nodeID": "51a170875b507f2f09ba206e",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_company"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "5980bcb2c3a62d5a7ca36773",
+                  "type": "next",
+                  "target": "740d3aa1dc5f6f8cea7b51f9"
+                },
+                "else": {
+                  "id": "207e7a63e5ed79e8b4b2ef9e",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "54cb55c4a08b9e498a76f5b4": {
+          "type": "block",
+          "nodeID": "54cb55c4a08b9e498a76f5b4",
+          "coords": [
+            1920,
+            0
+          ],
+          "data": {
+            "name": "Get Company",
+            "color": "",
+            "steps": [
+              "d7c32e83824dfa259fe20a7f",
+              "51a170875b507f2f09ba206e"
+            ]
+          }
+        },
+        "d61ce68fbe7977091276978e": {
+          "type": "text",
+          "nodeID": "d61ce68fbe7977091276978e",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "0c6bee162f4afa36366d2fe7",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What product or service are you interested in?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "66aec6823ca51f874a242d0b",
+                  "type": "next",
+                  "target": "d7cfa9a3ac77a7b6460a5428"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "d7cfa9a3ac77a7b6460a5428": {
+          "type": "captureV2",
+          "nodeID": "d7cfa9a3ac77a7b6460a5428",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_service"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "7d760694f6481fc278f415c5",
+                  "type": "next",
+                  "target": "8f09924748bde435997cd166"
+                },
+                "else": {
+                  "id": "2e4ca6a33b91f850045e9118",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "740d3aa1dc5f6f8cea7b51f9": {
+          "type": "block",
+          "nodeID": "740d3aa1dc5f6f8cea7b51f9",
+          "coords": [
+            2240,
+            0
+          ],
+          "data": {
+            "name": "Get Service",
+            "color": "",
+            "steps": [
+              "d61ce68fbe7977091276978e",
+              "d7cfa9a3ac77a7b6460a5428"
+            ]
+          }
+        },
+        "7d07b97ab73308703f7a2468": {
+          "type": "text",
+          "nodeID": "7d07b97ab73308703f7a2468",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "8582fd2708c77a96052b8729",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What's your approximate budget? (e.g. Under $1k / $1k–$5k / $5k+)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "91ca694e1b6f373114573465",
+                  "type": "next",
+                  "target": "f4bf71e3c74fde3c80b246a2"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "f4bf71e3c74fde3c80b246a2": {
+          "type": "captureV2",
+          "nodeID": "f4bf71e3c74fde3c80b246a2",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_budget"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "0f3419d6402de394c3d55e4a",
+                  "type": "next",
+                  "target": "1d55d125eb2a69744e49c6c9"
+                },
+                "else": {
+                  "id": "7b42a6de5bcfcacbdd24d1f5",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "8f09924748bde435997cd166": {
+          "type": "block",
+          "nodeID": "8f09924748bde435997cd166",
+          "coords": [
+            2560,
+            0
+          ],
+          "data": {
+            "name": "Get Budget",
+            "color": "",
+            "steps": [
+              "7d07b97ab73308703f7a2468",
+              "f4bf71e3c74fde3c80b246a2"
+            ]
+          }
+        },
+        "9f0fb407c3dc5b7f3293b3e6": {
+          "type": "text",
+          "nodeID": "9f0fb407c3dc5b7f3293b3e6",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "e47462a865b7cac338166b58",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "📅 When would you prefer to meet? (e.g. \"Tuesday at 2pm\" or \"this Friday morning\")"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "77121cc1de23b3a1f79feb87",
+                  "type": "next",
+                  "target": "123352a9b5ac3d389f7e717d"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "123352a9b5ac3d389f7e717d": {
+          "type": "captureV2",
+          "nodeID": "123352a9b5ac3d389f7e717d",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "appt_time"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "b22cf0e23d5dff6c7edf52c5",
+                  "type": "next",
+                  "target": "f79c6caff4f533cca8f76703"
+                },
+                "else": {
+                  "id": "59cd3d0fe24f9b44c3eeed0e",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "1d55d125eb2a69744e49c6c9": {
+          "type": "block",
+          "nodeID": "1d55d125eb2a69744e49c6c9",
+          "coords": [
+            2880,
+            0
+          ],
+          "data": {
+            "name": "Get Appt",
+            "color": "",
+            "steps": [
+              "9f0fb407c3dc5b7f3293b3e6",
+              "123352a9b5ac3d389f7e717d"
+            ]
+          }
+        },
+        "9ba79b82145d7064bf3ff7d1": {
+          "type": "text",
+          "nodeID": "9ba79b82145d7064bf3ff7d1",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "fa1dc7f23b63cdc88487305d",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "⚙️ Excellent! I'm booking your appointment and sending your details now — just a moment..."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "0ab298a92b79075c433413bd",
+                  "type": "next",
+                  "target": "b509d08bb5ed7fabce713a7a"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "b509d08bb5ed7fabce713a7a": {
+          "type": "api",
+          "nodeID": "b509d08bb5ed7fabce713a7a",
+          "data": {
+            "name": "📅 Book Google Calendar",
+            "url": "https://YOUR_N8N_URL/webhook/book-appointment",
+            "body": [],
+            "params": [],
+            "method": "POST",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "val": "application/json"
+              }
+            ],
+            "content": "{\n  \"name\": \"{lead_name}\",\n  \"email\": \"{lead_email}\",\n  \"phone\": \"{lead_phone}\",\n  \"company\": \"{lead_company}\",\n  \"service\": \"{lead_service}\",\n  \"budget\": \"{lead_budget}\",\n  \"preferred_time\": \"{appt_time}\"\n}",
+            "mappings": [
+              {
+                "path": "event_id",
+                "var": "calendar_event_id"
+              }
+            ],
+            "bodyType": "rawInput",
+            "selectedAction": "Make a POST Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "85889513017479a8c395baf8",
+                  "type": "next",
+                  "target": "8cd840ab8388d904e6b40fcc"
+                },
+                "fail": {
+                  "id": "32777ff4076176ad1cd2a18f",
+                  "type": "fail",
+                  "target": "8cd840ab8388d904e6b40fcc"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "8cd840ab8388d904e6b40fcc": {
+          "type": "api",
+          "nodeID": "8cd840ab8388d904e6b40fcc",
+          "data": {
+            "name": "📊 Save to Google Sheets",
+            "url": "https://YOUR_N8N_URL/webhook/save-lead",
+            "body": [],
+            "params": [],
+            "method": "POST",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "val": "application/json"
+              }
+            ],
+            "content": "{\n  \"name\": \"{lead_name}\",\n  \"email\": \"{lead_email}\",\n  \"phone\": \"{lead_phone}\",\n  \"company\": \"{lead_company}\",\n  \"service\": \"{lead_service}\",\n  \"budget\": \"{lead_budget}\",\n  \"preferred_time\": \"{appt_time}\",\n  \"source\": \"chatbot\",\n  \"timestamp\": \"{timestamp}\"\n}",
+            "mappings": [],
+            "bodyType": "rawInput",
+            "selectedAction": "Make a POST Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "55d5637371d0743350c6f722",
+                  "type": "next",
+                  "target": "0157e786183336b8f1d38470"
+                },
+                "fail": {
+                  "id": "a0c7d6f976c863d19cbae8b2",
+                  "type": "fail",
+                  "target": "0157e786183336b8f1d38470"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "0157e786183336b8f1d38470": {
+          "type": "api",
+          "nodeID": "0157e786183336b8f1d38470",
+          "data": {
+            "name": "📧 Send Confirmation to Customer",
+            "url": "https://YOUR_N8N_URL/webhook/send-confirmation",
+            "body": [],
+            "params": [],
+            "method": "POST",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "val": "application/json"
+              }
+            ],
+            "content": "{\n  \"to\": \"{lead_email}\",\n  \"name\": \"{lead_name}\",\n  \"service\": \"{lead_service}\",\n  \"preferred_time\": \"{appt_time}\"\n}",
+            "mappings": [],
+            "bodyType": "rawInput",
+            "selectedAction": "Make a POST Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "29cad2c7be86b28303c34aa8",
+                  "type": "next",
+                  "target": "82b233bacc7bf5ea28007042"
+                },
+                "fail": {
+                  "id": "f4fc13278ed5544e4331a9f3",
+                  "type": "fail",
+                  "target": "82b233bacc7bf5ea28007042"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "82b233bacc7bf5ea28007042": {
+          "type": "api",
+          "nodeID": "82b233bacc7bf5ea28007042",
+          "data": {
+            "name": "📨 Notify Team",
+            "url": "https://YOUR_N8N_URL/webhook/notify-team",
+            "body": [],
+            "params": [],
+            "method": "POST",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "val": "application/json"
+              }
+            ],
+            "content": "{\n  \"lead_name\": \"{lead_name}\",\n  \"lead_email\": \"{lead_email}\",\n  \"lead_phone\": \"{lead_phone}\",\n  \"lead_company\": \"{lead_company}\",\n  \"lead_service\": \"{lead_service}\",\n  \"lead_budget\": \"{lead_budget}\",\n  \"preferred_time\": \"{appt_time}\"\n}",
+            "mappings": [],
+            "bodyType": "rawInput",
+            "selectedAction": "Make a POST Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "3016c93e38d57445229bd8e3",
+                  "type": "next",
+                  "target": "089093be80d0a4959f2c3ce3"
+                },
+                "fail": {
+                  "id": "06f819b73f418c89042044c8",
+                  "type": "fail",
+                  "target": "089093be80d0a4959f2c3ce3"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "f79c6caff4f533cca8f76703": {
+          "type": "block",
+          "nodeID": "f79c6caff4f533cca8f76703",
+          "coords": [
+            3200,
+            0
+          ],
+          "data": {
+            "name": "Processing",
+            "color": "#2e7d32",
+            "steps": [
+              "9ba79b82145d7064bf3ff7d1",
+              "b509d08bb5ed7fabce713a7a",
+              "8cd840ab8388d904e6b40fcc",
+              "0157e786183336b8f1d38470",
+              "82b233bacc7bf5ea28007042"
+            ]
+          }
+        },
+        "ff51ec6c971f3cca753f83b8": {
+          "type": "text",
+          "nodeID": "ff51ec6c971f3cca753f83b8",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "6e08437b141d23a52b5972b7",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "✅ You're all set! Your appointment request has been submitted and a confirmation email is on its way to you.\n\nThank you for reaching out — our team will be in touch soon. Have a great day! 😊"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "6895c649cf66bf1722ef9f9c",
+                  "type": "next",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "089093be80d0a4959f2c3ce3": {
+          "type": "block",
+          "nodeID": "089093be80d0a4959f2c3ce3",
+          "coords": [
+            3520,
+            0
+          ],
+          "data": {
+            "name": "Confirmed",
+            "color": "",
+            "steps": [
+              "ff51ec6c971f3cca753f83b8"
+            ]
+          }
+        }
+      }
+    },
+    "99729af62573f3388bcd8fe3": {
+      "name": "Template Diagram",
+      "type": "TEMPLATE",
+      "zoom": 100,
+      "nodes": {
+        "d7361e78889621aa5d929b14": {
+          "type": "start",
+          "nodeID": "d7361e78889621aa5d929b14",
+          "coords": [
+            360,
+            120
+          ],
+          "data": {
+            "name": "Start",
+            "color": "#43494E",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "035c3c2dc4f1d6ab0d084978",
+                  "type": "next",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            },
+            "steps": []
+          }
+        }
+      }
+    }
+  }
+}

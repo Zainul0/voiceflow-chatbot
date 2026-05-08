@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voiceflow Chatbot</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .chat-container {
+      width: 420px;
+      max-width: 100vw;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+      display: flex;
+      flex-direction: column;
+      height: 600px;
+    }
+
+    .chat-header {
+      padding: 16px 20px;
+      background: #5b3af5;
+      color: #fff;
+      border-radius: 16px 16px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .chat-header h1 { font-size: 1rem; font-weight: 600; }
+
+    .reset-btn {
+      background: rgba(255,255,255,0.2);
+      border: none;
+      color: #fff;
+      padding: 5px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+    .reset-btn:hover { background: rgba(255,255,255,0.35); }
+
+    .messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bubble {
+      max-width: 80%;
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-size: 0.9rem;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .bubble.agent {
+      background: #f0f2f5;
+      color: #1a1a1a;
+      align-self: flex-start;
+      border-bottom-left-radius: 4px;
+    }
+
+    .bubble.user {
+      background: #5b3af5;
+      color: #fff;
+      align-self: flex-end;
+      border-bottom-right-radius: 4px;
+    }
+
+    .choices {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-self: flex-start;
+    }
+
+    .choice-btn {
+      padding: 6px 14px;
+      border: 1.5px solid #5b3af5;
+      color: #5b3af5;
+      background: #fff;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .choice-btn:hover { background: #f0ecff; }
+
+    .typing {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+      padding: 10px 14px;
+      background: #f0f2f5;
+      border-radius: 14px;
+      border-bottom-left-radius: 4px;
+      align-self: flex-start;
+    }
+    .typing span {
+      width: 7px; height: 7px;
+      background: #aaa;
+      border-radius: 50%;
+      animation: bounce 1.2s infinite;
+    }
+    .typing span:nth-child(2) { animation-delay: 0.2s; }
+    .typing span:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes bounce {
+      0%, 60%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-5px); }
+    }
+
+    .input-row {
+      padding: 12px 16px;
+      border-top: 1px solid #e8e8e8;
+      display: flex;
+      gap: 8px;
+    }
+
+    .input-row input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 24px;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .input-row input:focus { border-color: #5b3af5; }
+
+    .send-btn {
+      background: #5b3af5;
+      border: none;
+      color: #fff;
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .send-btn:hover { background: #4a2ee0; }
+    .send-btn:disabled { background: #ccc; cursor: default; }
+  </style>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <h1>Voiceflow Chatbot</h1>
+      <button class="reset-btn" id="resetBtn">↺ Reset</button>
+    </div>
+    <div class="messages" id="messages"></div>
+    <div class="input-row">
+      <input type="text" id="msgInput" placeholder="Type a message…" autocomplete="off" />
+      <button class="send-btn" id="sendBtn">➤</button>
+    </div>
+  </div>
+
+  <script>
+    const messagesEl = document.getElementById('messages');
+    const msgInput = document.getElementById('msgInput');
+    const sendBtn = document.getElementById('sendBtn');
+    const resetBtn = document.getElementById('resetBtn');
+
+    let userId = crypto.randomUUID();
+    let busy = false;
+
+    function scrollBottom() {
+      messagesEl.scrollTop = messagesEl.scrollHeight;
+    }
+
+    function addBubble(text, who) {
+      const div = document.createElement('div');
+      div.className = `bubble ${who}`;
+      div.textContent = text;
+      messagesEl.appendChild(div);
+      scrollBottom();
+      return div;
+    }
+
+    function addChoices(choices) {
+      if (!choices.length) return;
+      const row = document.createElement('div');
+      row.className = 'choices';
+      choices.forEach((label) => {
+        const btn = document.createElement('button');
+        btn.className = 'choice-btn';
+        btn.textContent = label;
+        btn.onclick = () => {
+          row.remove();
+          sendMessage(label);
+        };
+        row.appendChild(btn);
+      });
+      messagesEl.appendChild(row);
+      scrollBottom();
+    }
+
+    function showTyping() {
+      const el = document.createElement('div');
+      el.className = 'typing';
+      el.innerHTML = '<span></span><span></span><span></span>';
+      messagesEl.appendChild(el);
+      scrollBottom();
+      return el;
+    }
+
+    async function apiPost(path, body) {
+      const res = await fetch(path, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+      return res.json();
+    }
+
+    async function sendMessage(text) {
+      if (busy) return;
+      busy = true;
+      sendBtn.disabled = true;
+
+      addBubble(text, 'user');
+      const typing = showTyping();
+
+      try {
+        const data = await apiPost('/api/chat', { userId, message: text });
+        typing.remove();
+        if (data.error) {
+          addBubble('Error: ' + data.error, 'agent');
+        } else {
+          if (data.text) addBubble(data.text, 'agent');
+          addChoices(data.choices || []);
+          if (data.ended) addBubble('[Conversation ended — click Reset to start again]', 'agent');
+        }
+      } catch (err) {
+        typing.remove();
+        addBubble('Network error: ' + err.message, 'agent');
+      }
+
+      busy = false;
+      sendBtn.disabled = false;
+      msgInput.focus();
+    }
+
+    async function launchSession() {
+      busy = true;
+      sendBtn.disabled = true;
+      const typing = showTyping();
+      try {
+        const data = await apiPost('/api/launch', { userId });
+        typing.remove();
+        if (data.text) addBubble(data.text, 'agent');
+        addChoices(data.choices || []);
+      } catch (err) {
+        typing.remove();
+        addBubble('Could not connect to agent.', 'agent');
+      }
+      busy = false;
+      sendBtn.disabled = false;
+      msgInput.focus();
+    }
+
+    async function resetSession() {
+      await fetch('/api/reset', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ userId }),
+      });
+      messagesEl.innerHTML = '';
+      await launchSession();
+    }
+
+    sendBtn.addEventListener('click', () => {
+      const text = msgInput.value.trim();
+      if (!text) return;
+      msgInput.value = '';
+      sendMessage(text);
+    });
+
+    msgInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') sendBtn.click();
+    });
+
+    resetBtn.addEventListener('click', resetSession);
+
+    launchSession();
+  </script>
+</body>
+</html>

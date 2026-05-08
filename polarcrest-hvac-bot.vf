@@ -1,0 +1,2265 @@
+{
+  "_version": "1.2",
+  "project": {
+    "_id": "64bf179947d6eb5b04936861",
+    "teamID": "0572a570b106c9dd1004e160",
+    "name": "PolarCrest HVAC AI Receptionist",
+    "platform": "webchat",
+    "type": "chat",
+    "devVersion": "c8c4ef4063a0ab24d7e4d979",
+    "liveVersion": null,
+    "creatorID": 0,
+    "members": [],
+    "_version": 1.2,
+    "updatedAt": "2026-05-08T11:11:30.069Z",
+    "createdAt": "2026-05-08T11:11:30.069Z"
+  },
+  "version": {
+    "_id": "c8c4ef4063a0ab24d7e4d979",
+    "name": "Initial Version",
+    "_version": 4.05,
+    "creatorID": 0,
+    "projectID": "64bf179947d6eb5b04936861",
+    "rootDiagramID": "f192ed1d823f2ed0a630561f",
+    "variables": [
+      "system_type",
+      "issue_desc",
+      "customer_city",
+      "customer_name",
+      "customer_phone",
+      "customer_email",
+      "service_address",
+      "preferred_time",
+      "faq_question",
+      "lead_name",
+      "lead_phone",
+      "lead_email",
+      "lead_city",
+      "lead_service",
+      "sessions",
+      "user_id",
+      "timestamp",
+      "platform",
+      "locale"
+    ],
+    "topics": [
+      {
+        "sourceID": "f192ed1d823f2ed0a630561f",
+        "type": "DIAGRAM"
+      }
+    ],
+    "components": [],
+    "domains": [
+      {
+        "id": "d4486217e876155a62a5c37c",
+        "name": "Home",
+        "live": true,
+        "topicIDs": [
+          "f192ed1d823f2ed0a630561f"
+        ],
+        "rootDiagramID": "f192ed1d823f2ed0a630561f",
+        "updatedBy": 0,
+        "updatedAt": "2026-05-08T11:11:30.069Z"
+      }
+    ],
+    "canvasTemplates": [],
+    "prototype": {
+      "type": "chat",
+      "data": {
+        "name": "PolarCrest HVAC AI Receptionist",
+        "locales": [
+          "en-US"
+        ]
+      },
+      "model": {
+        "intents": [],
+        "slots": []
+      },
+      "context": {
+        "stack": [
+          {
+            "diagramID": "f192ed1d823f2ed0a630561f",
+            "storage": {},
+            "variables": {}
+          }
+        ],
+        "variables": {}
+      },
+      "settings": {},
+      "platform": "webchat"
+    },
+    "platformData": {
+      "slots": [],
+      "intents": [
+        {
+          "key": "VF.YES",
+          "name": "VF.YES",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        },
+        {
+          "key": "VF.NO",
+          "name": "VF.NO",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        },
+        {
+          "key": "None",
+          "name": "None",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        }
+      ],
+      "settings": {
+        "restart": true,
+        "repeat": 100,
+        "locales": [
+          "en-US"
+        ]
+      },
+      "publishing": {
+        "avatar": "https://cdn.voiceflow.com/assets/logo.png",
+        "color": "#e65c00",
+        "description": "AI Receptionist — book appointments, get answers, emergency triage.",
+        "feedback": false,
+        "image": "https://cdn.voiceflow.com/assets/logo.png",
+        "persistence": "localStorage",
+        "position": "right",
+        "spacing": {
+          "side": 24,
+          "bottom": 24
+        },
+        "title": "PolarCrest HVAC",
+        "watermark": true
+      },
+      "platform": "webchat"
+    }
+  },
+  "diagrams": {
+    "f192ed1d823f2ed0a630561f": {
+      "_id": "f192ed1d823f2ed0a630561f",
+      "name": "ROOT",
+      "type": "TOPIC",
+      "modified": 1778238690,
+      "variables": [],
+      "intentStepIDs": [],
+      "offsetX": 0,
+      "offsetY": 0,
+      "zoom": 75,
+      "nodes": {
+        "5d2cc4a6caa5df86b8271228": {
+          "type": "start",
+          "nodeID": "5d2cc4a6caa5df86b8271228",
+          "coords": [
+            0,
+            0
+          ],
+          "data": {
+            "name": "Start",
+            "color": "#43494E",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "69ffcb549328305a55c4c581",
+                  "type": "next",
+                  "target": "1bac8d7f51725e3d0a60d74f"
+                }
+              },
+              "dynamic": []
+            },
+            "steps": []
+          }
+        },
+        "f4726739a0fd23f7a8c25741": {
+          "type": "text",
+          "nodeID": "f4726739a0fd23f7a8c25741",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "f98a37377fc979f80ac8b734",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Hi there! Welcome to PolarCrest HVAC Solutions — Comfort You Can Count On. I'm your AI receptionist. How can I help you today?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "aca4ee08973e1bb04afa5c49",
+                  "type": "next",
+                  "target": "69eb1414e674d12d475c90ee"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "1bac8d7f51725e3d0a60d74f": {
+          "type": "block",
+          "nodeID": "1bac8d7f51725e3d0a60d74f",
+          "coords": [
+            320,
+            0
+          ],
+          "data": {
+            "name": "Welcome",
+            "color": "#e65c00",
+            "steps": [
+              "f4726739a0fd23f7a8c25741"
+            ]
+          }
+        },
+        "4e296ce6b0563820ccdc7445": {
+          "type": "buttons",
+          "nodeID": "4e296ce6b0563820ccdc7445",
+          "data": {
+            "name": "Buttons",
+            "noMatch": null,
+            "noReply": null,
+            "intentScope": "GLOBAL",
+            "buttons": [
+              {
+                "id": "b3b8d5aec6fccb96512d2326",
+                "name": "I have an emergency",
+                "actions": []
+              },
+              {
+                "id": "8ee43cc41aebfa78eb460931",
+                "name": "Book a service appointment",
+                "actions": []
+              },
+              {
+                "id": "b5dc9355f9ad83100520dd97",
+                "name": "Ask about services / pricing",
+                "actions": []
+              },
+              {
+                "id": "1da02a59b6d11713d6717a9c",
+                "name": "Get a free estimate",
+                "actions": []
+              }
+            ],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "else": {
+                  "id": "934e885533fec664ddf2a643",
+                  "type": "else",
+                  "target": "bc5048951b269de7214c6337"
+                }
+              },
+              "dynamic": [
+                {
+                  "type": "",
+                  "target": "95c608ecc8c69907a9674d54",
+                  "id": "b3b8d5aec6fccb96512d2326"
+                },
+                {
+                  "type": "",
+                  "target": "bd227fb0d376b7b91e46a85c",
+                  "id": "8ee43cc41aebfa78eb460931"
+                },
+                {
+                  "type": "",
+                  "target": "bc5048951b269de7214c6337",
+                  "id": "b5dc9355f9ad83100520dd97"
+                },
+                {
+                  "type": "",
+                  "target": "c44f9f5a0194ddcfc3524649",
+                  "id": "1da02a59b6d11713d6717a9c"
+                }
+              ]
+            }
+          }
+        },
+        "69eb1414e674d12d475c90ee": {
+          "type": "block",
+          "nodeID": "69eb1414e674d12d475c90ee",
+          "coords": [
+            640,
+            0
+          ],
+          "data": {
+            "name": "Main Menu",
+            "color": "",
+            "steps": [
+              "4e296ce6b0563820ccdc7445"
+            ]
+          }
+        },
+        "d2213306257754cd659aa867": {
+          "type": "text",
+          "nodeID": "d2213306257754cd659aa867",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "56f1101d1f9d5be1fb6f1db9",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "I understand. Please tell me what's happening so I can help right away:"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "f45685e89d45c1b844c3465d",
+                  "type": "next",
+                  "target": "4b9b5d9599da751dd98abe08"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "4b9b5d9599da751dd98abe08": {
+          "type": "buttons",
+          "nodeID": "4b9b5d9599da751dd98abe08",
+          "data": {
+            "name": "Buttons",
+            "noMatch": null,
+            "noReply": null,
+            "intentScope": "GLOBAL",
+            "buttons": [
+              {
+                "id": "b0717fe73a1290bb2c39d570",
+                "name": "Gas smell / suspected leak",
+                "actions": []
+              },
+              {
+                "id": "481ebb19bca773fe059f576f",
+                "name": "Carbon monoxide alarm",
+                "actions": []
+              },
+              {
+                "id": "501129633d513450fed5ab1b",
+                "name": "No heat / no cooling",
+                "actions": []
+              },
+              {
+                "id": "31a886f3c10464a6eb0f7618",
+                "name": "Other urgent issue",
+                "actions": []
+              }
+            ],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "else": {
+                  "id": "25fdf26ff853088aead7f5c8",
+                  "type": "else",
+                  "target": "507a72ae02170543f7c1c3e0"
+                }
+              },
+              "dynamic": [
+                {
+                  "type": "",
+                  "target": "cb76b13d676e1d11024aabb3",
+                  "id": "b0717fe73a1290bb2c39d570"
+                },
+                {
+                  "type": "",
+                  "target": "971b23200ea3516ddad30658",
+                  "id": "481ebb19bca773fe059f576f"
+                },
+                {
+                  "type": "",
+                  "target": "81acff67c18d9e24e3074708",
+                  "id": "501129633d513450fed5ab1b"
+                },
+                {
+                  "type": "",
+                  "target": "507a72ae02170543f7c1c3e0",
+                  "id": "31a886f3c10464a6eb0f7618"
+                }
+              ]
+            }
+          }
+        },
+        "95c608ecc8c69907a9674d54": {
+          "type": "block",
+          "nodeID": "95c608ecc8c69907a9674d54",
+          "coords": [
+            960,
+            -700
+          ],
+          "data": {
+            "name": "Emergency Triage",
+            "color": "",
+            "steps": [
+              "d2213306257754cd659aa867",
+              "4b9b5d9599da751dd98abe08"
+            ]
+          }
+        },
+        "842623aa06d5f768b5f5ce0b": {
+          "type": "text",
+          "nodeID": "842623aa06d5f768b5f5ce0b",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "a2e1754af27f9931e93f33a0",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "EVACUATE YOUR HOME IMMEDIATELY.\n\n1. Leave now — do not operate any switches.\n2. Call Enbridge Gas: 1-866-763-5427\n3. Once outside and safe, call our 24/7 emergency line: (905) 712-4499\n\nDo NOT re-enter until Enbridge Gas clears the property."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "edd9e891fa96ed10535a119f",
+                  "type": "next",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "cb76b13d676e1d11024aabb3": {
+          "type": "block",
+          "nodeID": "cb76b13d676e1d11024aabb3",
+          "coords": [
+            1280,
+            -1100
+          ],
+          "data": {
+            "name": "Gas Leak — EVACUATE",
+            "color": "#c62828",
+            "steps": [
+              "842623aa06d5f768b5f5ce0b"
+            ]
+          }
+        },
+        "d33d6090393095e937717523": {
+          "type": "text",
+          "nodeID": "d33d6090393095e937717523",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "23b9c90313bf36e059f64d1f",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "GET OUT OF THE BUILDING NOW.\n\n1. Evacuate everyone immediately.\n2. Call 911 right away.\n3. Once safe, call our emergency line: (905) 712-4499\n\nCarbon monoxide is odourless and can be fatal. Do NOT re-enter until emergency services clear it."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "7a684ebd308c3f81f59e8883",
+                  "type": "next",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "971b23200ea3516ddad30658": {
+          "type": "block",
+          "nodeID": "971b23200ea3516ddad30658",
+          "coords": [
+            1280,
+            -700
+          ],
+          "data": {
+            "name": "CO Alarm — EVACUATE",
+            "color": "#c62828",
+            "steps": [
+              "d33d6090393095e937717523"
+            ]
+          }
+        },
+        "35ca66b26c930cf03bd16fd7": {
+          "type": "text",
+          "nodeID": "35ca66b26c930cf03bd16fd7",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "e6beb80f6fbc49824808f974",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "This is a heating or cooling emergency. Call our 24/7 emergency dispatch line now:\n\n(905) 712-4499\n\nWe dispatch within 2-4 hours. Emergency fee: $185 residential.\n\nOr I can book you a priority appointment right now:"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "e07e510a618eff1550868fff",
+                  "type": "next",
+                  "target": "bd227fb0d376b7b91e46a85c"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "81acff67c18d9e24e3074708": {
+          "type": "block",
+          "nodeID": "81acff67c18d9e24e3074708",
+          "coords": [
+            1280,
+            -300
+          ],
+          "data": {
+            "name": "No Heat / No Cooling",
+            "color": "#e65100",
+            "steps": [
+              "35ca66b26c930cf03bd16fd7"
+            ]
+          }
+        },
+        "945facd75058ef50f4cb2103": {
+          "type": "text",
+          "nodeID": "945facd75058ef50f4cb2103",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "8f25d9cbfbde18cf712ac793",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "For immediate assistance call our emergency line (24/7): (905) 712-4499\n\nI can also book you a priority appointment — let's collect your details:"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "c51eeda1d13b951c0c451524",
+                  "type": "next",
+                  "target": "bd227fb0d376b7b91e46a85c"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "507a72ae02170543f7c1c3e0": {
+          "type": "block",
+          "nodeID": "507a72ae02170543f7c1c3e0",
+          "coords": [
+            1280,
+            100
+          ],
+          "data": {
+            "name": "Other Urgent",
+            "color": "#e65100",
+            "steps": [
+              "945facd75058ef50f4cb2103"
+            ]
+          }
+        },
+        "57e6b8b9f2b717cff6a4bccf": {
+          "type": "buttons",
+          "nodeID": "57e6b8b9f2b717cff6a4bccf",
+          "data": {
+            "name": "Buttons",
+            "noMatch": null,
+            "noReply": null,
+            "intentScope": "GLOBAL",
+            "buttons": [
+              {
+                "id": "49e86f221bfc0def223c4857",
+                "name": "Residential",
+                "actions": []
+              },
+              {
+                "id": "3d08dc66a4a512a208bf6770",
+                "name": "Commercial",
+                "actions": []
+              }
+            ],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "else": {
+                  "id": "d77cd02e2bd6b1eb500f1a63",
+                  "type": "else",
+                  "target": "d7712a942da2230e498b79cb"
+                }
+              },
+              "dynamic": [
+                {
+                  "type": "",
+                  "target": "d7712a942da2230e498b79cb",
+                  "id": "49e86f221bfc0def223c4857"
+                },
+                {
+                  "type": "",
+                  "target": "c5a059718b1f4c8376fe258d",
+                  "id": "3d08dc66a4a512a208bf6770"
+                }
+              ]
+            }
+          }
+        },
+        "bd227fb0d376b7b91e46a85c": {
+          "type": "block",
+          "nodeID": "bd227fb0d376b7b91e46a85c",
+          "coords": [
+            1600,
+            0
+          ],
+          "data": {
+            "name": "Residential or Commercial?",
+            "color": "",
+            "steps": [
+              "57e6b8b9f2b717cff6a4bccf"
+            ]
+          }
+        },
+        "8d416b8a0bcd85bc2629904c": {
+          "type": "text",
+          "nodeID": "8d416b8a0bcd85bc2629904c",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "7f90de6eb16b3fdbb97aff3f",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "For commercial accounts, I'll collect your contact details and our commercial team will reach out within one business day with a custom quote and available time slots."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "439fcfd69dbf51caba4bc023",
+                  "type": "next",
+                  "target": "c44f9f5a0194ddcfc3524649"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "c5a059718b1f4c8376fe258d": {
+          "type": "block",
+          "nodeID": "c5a059718b1f4c8376fe258d",
+          "coords": [
+            1920,
+            -300
+          ],
+          "data": {
+            "name": "Commercial",
+            "color": "#1565c0",
+            "steps": [
+              "8d416b8a0bcd85bc2629904c"
+            ]
+          }
+        },
+        "febb145ba34aca518645a6dc": {
+          "type": "text",
+          "nodeID": "febb145ba34aca518645a6dc",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "cd49ddf7b8897f69ecd8f9c4",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Which system needs service? (e.g. Furnace, Air Conditioner, Heat Pump, Ductwork, Thermostat)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "d725f79ef7bd9ded4da4c187",
+                  "type": "next",
+                  "target": "65e3706cc366906dd193e028"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "65e3706cc366906dd193e028": {
+          "type": "captureV2",
+          "nodeID": "65e3706cc366906dd193e028",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "system_type"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "26218408051f7a6cc22a5b8a",
+                  "type": "next",
+                  "target": "82c3906a8bdc92ae1dff9611"
+                },
+                "else": {
+                  "id": "6c88b456ddb818c3de4234e9",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "d7712a942da2230e498b79cb": {
+          "type": "block",
+          "nodeID": "d7712a942da2230e498b79cb",
+          "coords": [
+            1920,
+            0
+          ],
+          "data": {
+            "name": "Which System?",
+            "color": "",
+            "steps": [
+              "febb145ba34aca518645a6dc",
+              "65e3706cc366906dd193e028"
+            ]
+          }
+        },
+        "43b857fba3bcdf385c5aa84b": {
+          "type": "text",
+          "nodeID": "43b857fba3bcdf385c5aa84b",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "9049abf7f543869c43251198",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Briefly describe what's happening. (e.g. \"Not turning on\", \"Loud banging noise\", \"Time for annual tune-up\")"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "bc466a57000ffd6bd5b1dd2f",
+                  "type": "next",
+                  "target": "9f54521c39defbb951ce276f"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "9f54521c39defbb951ce276f": {
+          "type": "captureV2",
+          "nodeID": "9f54521c39defbb951ce276f",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "issue_desc"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "7c559d48488c0ad5bd6333e1",
+                  "type": "next",
+                  "target": "8bea0c950a4d2fb8880d31ce"
+                },
+                "else": {
+                  "id": "f93c37740ab53b292a741c8a",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "82c3906a8bdc92ae1dff9611": {
+          "type": "block",
+          "nodeID": "82c3906a8bdc92ae1dff9611",
+          "coords": [
+            2240,
+            0
+          ],
+          "data": {
+            "name": "Describe Issue",
+            "color": "",
+            "steps": [
+              "43b857fba3bcdf385c5aa84b",
+              "9f54521c39defbb951ce276f"
+            ]
+          }
+        },
+        "6d50096c93bb8133211c502f": {
+          "type": "text",
+          "nodeID": "6d50096c93bb8133211c502f",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "103e3a05e2749572188e6ba6",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What city are you located in?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "bb50cee9d5c7431bb5b499a6",
+                  "type": "next",
+                  "target": "0a9dd09b82227367a6515568"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "0a9dd09b82227367a6515568": {
+          "type": "captureV2",
+          "nodeID": "0a9dd09b82227367a6515568",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "customer_city"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "8a78a925327e062b896d1d6b",
+                  "type": "next",
+                  "target": "0f5cb33d4c70726e38cb6456"
+                },
+                "else": {
+                  "id": "0297d52ac316deeca66adb67",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "8bea0c950a4d2fb8880d31ce": {
+          "type": "block",
+          "nodeID": "8bea0c950a4d2fb8880d31ce",
+          "coords": [
+            2560,
+            0
+          ],
+          "data": {
+            "name": "City?",
+            "color": "",
+            "steps": [
+              "6d50096c93bb8133211c502f",
+              "0a9dd09b82227367a6515568"
+            ]
+          }
+        },
+        "49e9545df8eed15c54c0dfdd": {
+          "type": "text",
+          "nodeID": "49e9545df8eed15c54c0dfdd",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "456ba6490ffb0c1334a974d4",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Thanks! We serve Mississauga, Brampton, and Oakville at no extra charge. A $35 travel surcharge applies for Etobicoke, Vaughan, Milton, and Burlington."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "5bf9d0551122a766d469b9d3",
+                  "type": "next",
+                  "target": "c8226da81c0c4cd9b44d9ff4"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "0f5cb33d4c70726e38cb6456": {
+          "type": "block",
+          "nodeID": "0f5cb33d4c70726e38cb6456",
+          "coords": [
+            2880,
+            0
+          ],
+          "data": {
+            "name": "Zone Notice",
+            "color": "",
+            "steps": [
+              "49e9545df8eed15c54c0dfdd"
+            ]
+          }
+        },
+        "78206266a3167bf19c720296": {
+          "type": "text",
+          "nodeID": "78206266a3167bf19c720296",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "6749e282af6ba4398693d7c6",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What's your full name?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "3c0e3347d01148805e9e2823",
+                  "type": "next",
+                  "target": "d2df399cb5d4808634e725fc"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "d2df399cb5d4808634e725fc": {
+          "type": "captureV2",
+          "nodeID": "d2df399cb5d4808634e725fc",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "customer_name"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "12a57e427c76aaae3ea80baf",
+                  "type": "next",
+                  "target": "1c4e71878618718d8d5da6cb"
+                },
+                "else": {
+                  "id": "db2aa518de29f6767d56f442",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "c8226da81c0c4cd9b44d9ff4": {
+          "type": "block",
+          "nodeID": "c8226da81c0c4cd9b44d9ff4",
+          "coords": [
+            3200,
+            0
+          ],
+          "data": {
+            "name": "Your Name",
+            "color": "",
+            "steps": [
+              "78206266a3167bf19c720296",
+              "d2df399cb5d4808634e725fc"
+            ]
+          }
+        },
+        "ad654b9724697353547f7630": {
+          "type": "text",
+          "nodeID": "ad654b9724697353547f7630",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "8c71830f6f33e25f563d6e02",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What's the best phone number for our technician? (They call 20-30 min before arrival)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "8211752417811aa4f4406f75",
+                  "type": "next",
+                  "target": "a2383132475ebd39014ed860"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "a2383132475ebd39014ed860": {
+          "type": "captureV2",
+          "nodeID": "a2383132475ebd39014ed860",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "customer_phone"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "78a33451304dce5df95f95a5",
+                  "type": "next",
+                  "target": "195a8716433e0efe8fc7dda8"
+                },
+                "else": {
+                  "id": "a5fb2ec2ae9955d785126169",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "1c4e71878618718d8d5da6cb": {
+          "type": "block",
+          "nodeID": "1c4e71878618718d8d5da6cb",
+          "coords": [
+            3520,
+            0
+          ],
+          "data": {
+            "name": "Your Phone",
+            "color": "",
+            "steps": [
+              "ad654b9724697353547f7630",
+              "a2383132475ebd39014ed860"
+            ]
+          }
+        },
+        "902093fae68241296437fd2a": {
+          "type": "text",
+          "nodeID": "902093fae68241296437fd2a",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "d73f350c2443f981b27de3f4",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What's your email address? (For appointment confirmation)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "1c55cde752cd02742859c9c2",
+                  "type": "next",
+                  "target": "11e68f87e0b19aafbd0a7649"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "11e68f87e0b19aafbd0a7649": {
+          "type": "captureV2",
+          "nodeID": "11e68f87e0b19aafbd0a7649",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "customer_email"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "7392e6171e674977eb561422",
+                  "type": "next",
+                  "target": "ed85dcbd5d3642a73b934920"
+                },
+                "else": {
+                  "id": "e9dbcee51787fc967a1398f8",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "195a8716433e0efe8fc7dda8": {
+          "type": "block",
+          "nodeID": "195a8716433e0efe8fc7dda8",
+          "coords": [
+            3840,
+            0
+          ],
+          "data": {
+            "name": "Your Email",
+            "color": "",
+            "steps": [
+              "902093fae68241296437fd2a",
+              "11e68f87e0b19aafbd0a7649"
+            ]
+          }
+        },
+        "0a9123544f9dd803d9c71c2c": {
+          "type": "text",
+          "nodeID": "0a9123544f9dd803d9c71c2c",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "0ca9b282dccc6d583f955e9d",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What's the full service address? (Include unit number if applicable)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "a6a3ed9c5c1fed1e7b58008e",
+                  "type": "next",
+                  "target": "4e47ddfc996379799bfed0dd"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "4e47ddfc996379799bfed0dd": {
+          "type": "captureV2",
+          "nodeID": "4e47ddfc996379799bfed0dd",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "service_address"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "14578d8a2a5b643555b52b23",
+                  "type": "next",
+                  "target": "b34cf438e10d7a3f6ca7f4c4"
+                },
+                "else": {
+                  "id": "7bf0bdbcd9e7c2cd7614e12b",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "ed85dcbd5d3642a73b934920": {
+          "type": "block",
+          "nodeID": "ed85dcbd5d3642a73b934920",
+          "coords": [
+            4160,
+            0
+          ],
+          "data": {
+            "name": "Service Address",
+            "color": "",
+            "steps": [
+              "0a9123544f9dd803d9c71c2c",
+              "4e47ddfc996379799bfed0dd"
+            ]
+          }
+        },
+        "1cbae9b7d7cbbe7f08dd0479": {
+          "type": "text",
+          "nodeID": "1cbae9b7d7cbbe7f08dd0479",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "5324a4d7554e76ef7732c7b5",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "When would you prefer the appointment? (e.g. \"Tomorrow afternoon\", \"Friday 9am-12pm\"). Note: earliest availability is next business day for non-emergency calls."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "8ee49d08afc85a08147a7ac0",
+                  "type": "next",
+                  "target": "b6d5586a51ef4e4ab078b78b"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "b6d5586a51ef4e4ab078b78b": {
+          "type": "captureV2",
+          "nodeID": "b6d5586a51ef4e4ab078b78b",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "preferred_time"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "6d9589fff1c520ae3084dc26",
+                  "type": "next",
+                  "target": "8a260031ef3f8877755ebbd0"
+                },
+                "else": {
+                  "id": "2228a46cbc22a893effe7196",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "b34cf438e10d7a3f6ca7f4c4": {
+          "type": "block",
+          "nodeID": "b34cf438e10d7a3f6ca7f4c4",
+          "coords": [
+            4480,
+            0
+          ],
+          "data": {
+            "name": "Preferred Time",
+            "color": "",
+            "steps": [
+              "1cbae9b7d7cbbe7f08dd0479",
+              "b6d5586a51ef4e4ab078b78b"
+            ]
+          }
+        },
+        "503624bc86a7b55cea4265de": {
+          "type": "text",
+          "nodeID": "503624bc86a7b55cea4265de",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "671327f6f7ad756d0a0cf0bf",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Perfect! Booking your appointment now — just a moment..."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "38a458e3d23ae737c7f39a11",
+                  "type": "next",
+                  "target": "412feb61b4ddfe36c0709168"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "412feb61b4ddfe36c0709168": {
+          "type": "api",
+          "nodeID": "412feb61b4ddfe36c0709168",
+          "data": {
+            "name": "Book HVAC Appointment",
+            "url": "https://YOUR_N8N_URL/webhook/book-hvac-appointment",
+            "body": [],
+            "params": [],
+            "method": "POST",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "val": "application/json"
+              }
+            ],
+            "content": "{\n  \"name\": \"{customer_name}\",\n  \"email\": \"{customer_email}\",\n  \"phone\": \"{customer_phone}\",\n  \"city\": \"{customer_city}\",\n  \"service_address\": \"{service_address}\",\n  \"system_type\": \"{system_type}\",\n  \"issue\": \"{issue_desc}\",\n  \"preferred_time\": \"{preferred_time}\",\n  \"source\": \"chatbot\"\n}",
+            "mappings": [],
+            "bodyType": "rawInput",
+            "selectedAction": "Make a POST Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "a3c455809e66bb9b7a3112a7",
+                  "type": "next",
+                  "target": "3b9e6adbc8367a54e7995b03"
+                },
+                "fail": {
+                  "id": "e0869b432383cfe2a2c2b2cb",
+                  "type": "fail",
+                  "target": "3b9e6adbc8367a54e7995b03"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "8a260031ef3f8877755ebbd0": {
+          "type": "block",
+          "nodeID": "8a260031ef3f8877755ebbd0",
+          "coords": [
+            4800,
+            0
+          ],
+          "data": {
+            "name": "Book Appointment API",
+            "color": "#2e7d32",
+            "steps": [
+              "503624bc86a7b55cea4265de",
+              "412feb61b4ddfe36c0709168"
+            ]
+          }
+        },
+        "b5d38a754ed1384d732d294a": {
+          "type": "text",
+          "nodeID": "b5d38a754ed1384d732d294a",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "57ac075ccbc5885156472e82",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "You're all booked! A confirmation email is on its way. Our technician will call you 20-30 minutes before arrival.\n\nFor questions, call us at (905) 712-4480. Is there anything else I can help you with?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "e20db551a51b3712e50f032b",
+                  "type": "next",
+                  "target": "c3938912239507e6fd2e9d8e"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "3b9e6adbc8367a54e7995b03": {
+          "type": "block",
+          "nodeID": "3b9e6adbc8367a54e7995b03",
+          "coords": [
+            5120,
+            0
+          ],
+          "data": {
+            "name": "Booking Confirmed",
+            "color": "",
+            "steps": [
+              "b5d38a754ed1384d732d294a"
+            ]
+          }
+        },
+        "2f1c691e9cb5d43897b57c02": {
+          "type": "text",
+          "nodeID": "2f1c691e9cb5d43897b57c02",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "c462dbdef29aa9fc1597cfd2",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Happy to help! What would you like to know about our HVAC services or pricing?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "b92c49e42564ef5fc6103867",
+                  "type": "next",
+                  "target": "a2be0c052d71a84d49cc8412"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "a2be0c052d71a84d49cc8412": {
+          "type": "captureV2",
+          "nodeID": "a2be0c052d71a84d49cc8412",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "faq_question"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "213163bf57095859df483377",
+                  "type": "next",
+                  "target": "a8dea81107c493be26975530"
+                },
+                "else": {
+                  "id": "6ee2439729e1ae4083fae7e0",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "bc5048951b269de7214c6337": {
+          "type": "block",
+          "nodeID": "bc5048951b269de7214c6337",
+          "coords": [
+            960,
+            700
+          ],
+          "data": {
+            "name": "FAQ Start",
+            "color": "",
+            "steps": [
+              "2f1c691e9cb5d43897b57c02",
+              "a2be0c052d71a84d49cc8412"
+            ]
+          }
+        },
+        "c6a337e82bb3b06b90a6cc9c": {
+          "type": "generative",
+          "nodeID": "c6a337e82bb3b06b90a6cc9c",
+          "data": {
+            "name": "Response AI",
+            "prompt": "Customer question: {{[faq_question].faq_question}}. Answer helpfully using your knowledge of PolarCrest HVAC.",
+            "system": "You are the AI receptionist for PolarCrest HVAC Solutions, a certified HVAC contractor in Mississauga, Ontario. Answer customer questions helpfully and accurately.\n\nKEY FACTS:\n- Phone: (905) 712-4480 | Emergency 24/7: (905) 712-4499\n- Hours: Mon-Fri 7am-7pm, Sat 8am-4pm, Sun/Holidays emergency only\n- Service areas (no surcharge): Mississauga, Brampton, Oakville\n- Secondary zone (+$35 travel): Etobicoke, Vaughan, Milton, Burlington\n- Certifications: TSSA-registered, Gas-licensed G1/G2, HRAI member\n\nSERVICES & PRICES (CAD incl. HST):\n- Furnace tune-up: $129 | Diagnostic: $99 (waived if repair proceeds) | Replacement from $2,800 (standard 80% AFUE) / $3,600 (96%+ AFUE high-efficiency)\n- A/C tune-up: $129 | Diagnostic: $99 | Replacement from $3,200 (standard) / $4,400 (18+ SEER)\n- Heat pump: standard from $4,800 | cold-climate (-30C) from $6,200 | tune-up $149\n- Duct cleaning: up to 2,000 sqft $329 | large home $429 | sealing from $599\n- HRV/ERV service: $149 | Dryer vent cleaning: $99\n- Smart thermostat (Ecobee/Nest): from $249 | Whole-home humidifier: from $549\n- Mini-split single zone: from $2,400\n- Emergency dispatch: $185 residential / $225 commercial (after hours)\n\nREBATES AVAILABLE:\n- Enbridge HER+ rebate: up to $5,000 for 96%+ AFUE furnace\n- Heat pump rebate: up to $2,500 via Save on Energy\n- Canada Greener Homes Grant: up to $5,000\n- Ontario Greener Homes Loan: up to $40,000 interest-free\n\nPOLICIES:\n- Diagnostic $99 waived if repair proceeds same visit\n- Free estimates for equipment replacements (furnace, A/C, heat pump)\n- Cancellation: $49 fee if less than 4 hours notice\n- Labour warranty: 90 days | Parts: manufacturer warranty (1-5 years)\n- Financing available OAC\n\nBRANDS: Lennox, Carrier, Trane, York, Napoleon (furnaces); Mitsubishi, Daikin, Lennox, Bosch (heat pumps); Ecobee, Nest, Honeywell (thermostats)\n\nRULES:\n- Do NOT diagnose faults definitively — say \"it sounds like it could be X, but our technician will confirm on-site\"\n- Do NOT quote exact repair costs before diagnostic\n- Gas leak: direct to evacuate + call Enbridge 1-866-763-5427\n- CO alarm: direct to evacuate + call 911\n- Always end responses with: \"Is there anything else I can help you with?\"",
+            "maxTokens": 300,
+            "model": "gpt-3.5-turbo",
+            "temperature": 0.7,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "80d1a52c3744ca9e7bd1fee9",
+                  "type": "next",
+                  "target": "b14d2979171c442b75186e05"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "a8dea81107c493be26975530": {
+          "type": "block",
+          "nodeID": "a8dea81107c493be26975530",
+          "coords": [
+            1280,
+            700
+          ],
+          "data": {
+            "name": "AI Answer",
+            "color": "",
+            "steps": [
+              "c6a337e82bb3b06b90a6cc9c"
+            ]
+          }
+        },
+        "04cf060b71d3618a4b2b739b": {
+          "type": "buttons",
+          "nodeID": "04cf060b71d3618a4b2b739b",
+          "data": {
+            "name": "Buttons",
+            "noMatch": null,
+            "noReply": null,
+            "intentScope": "GLOBAL",
+            "buttons": [
+              {
+                "id": "0bbae0a9a2fc4c709d283d9d",
+                "name": "Book an appointment",
+                "actions": []
+              },
+              {
+                "id": "652ef6a633b66b5e17d61fab",
+                "name": "Ask another question",
+                "actions": []
+              },
+              {
+                "id": "6ea58a2630f1d71d56a38d55",
+                "name": "That's all, thanks",
+                "actions": []
+              }
+            ],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "else": {
+                  "id": "7204a75f74647fda1cec5701",
+                  "type": "else",
+                  "target": "bd227fb0d376b7b91e46a85c"
+                }
+              },
+              "dynamic": [
+                {
+                  "type": "",
+                  "target": "bd227fb0d376b7b91e46a85c",
+                  "id": "0bbae0a9a2fc4c709d283d9d"
+                },
+                {
+                  "type": "",
+                  "target": "bc5048951b269de7214c6337",
+                  "id": "652ef6a633b66b5e17d61fab"
+                },
+                {
+                  "type": "",
+                  "target": "c3938912239507e6fd2e9d8e",
+                  "id": "6ea58a2630f1d71d56a38d55"
+                }
+              ]
+            }
+          }
+        },
+        "b14d2979171c442b75186e05": {
+          "type": "block",
+          "nodeID": "b14d2979171c442b75186e05",
+          "coords": [
+            1600,
+            700
+          ],
+          "data": {
+            "name": "After FAQ",
+            "color": "",
+            "steps": [
+              "04cf060b71d3618a4b2b739b"
+            ]
+          }
+        },
+        "e990dca9bedfdb0d7c469224": {
+          "type": "text",
+          "nodeID": "e990dca9bedfdb0d7c469224",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "551ca01f6e43ff847fbfd885",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "I'd be happy to arrange a free estimate! What's your full name?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "dcbf79525750677968f0ac1f",
+                  "type": "next",
+                  "target": "dbf4c0a0444a472a7ed6d842"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "dbf4c0a0444a472a7ed6d842": {
+          "type": "captureV2",
+          "nodeID": "dbf4c0a0444a472a7ed6d842",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_name"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "f9eff5b8ae55b2b13b2948b7",
+                  "type": "next",
+                  "target": "eb6c8c2a6cc9e24f179cc22d"
+                },
+                "else": {
+                  "id": "7251fa8d281fc9ec573d7e86",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "c44f9f5a0194ddcfc3524649": {
+          "type": "block",
+          "nodeID": "c44f9f5a0194ddcfc3524649",
+          "coords": [
+            960,
+            1400
+          ],
+          "data": {
+            "name": "Lead: Name",
+            "color": "",
+            "steps": [
+              "e990dca9bedfdb0d7c469224",
+              "dbf4c0a0444a472a7ed6d842"
+            ]
+          }
+        },
+        "b802af2b6344edf5f2be4b8b": {
+          "type": "text",
+          "nodeID": "b802af2b6344edf5f2be4b8b",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "9d335a98fde7ad3856724853",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What's your phone number?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "541acd258c07c05ade467438",
+                  "type": "next",
+                  "target": "953da58d51d57d02540241ee"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "953da58d51d57d02540241ee": {
+          "type": "captureV2",
+          "nodeID": "953da58d51d57d02540241ee",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_phone"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "a76f214904067d45921ce798",
+                  "type": "next",
+                  "target": "7dedd33ec972720b71dd1786"
+                },
+                "else": {
+                  "id": "bcffb43674ccf107f7e96ccf",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "eb6c8c2a6cc9e24f179cc22d": {
+          "type": "block",
+          "nodeID": "eb6c8c2a6cc9e24f179cc22d",
+          "coords": [
+            1280,
+            1400
+          ],
+          "data": {
+            "name": "Lead: Phone",
+            "color": "",
+            "steps": [
+              "b802af2b6344edf5f2be4b8b",
+              "953da58d51d57d02540241ee"
+            ]
+          }
+        },
+        "3580e53b3e1dc826663b4d13": {
+          "type": "text",
+          "nodeID": "3580e53b3e1dc826663b4d13",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "783a7d960c0abf7eb11db1e3",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What's your email address?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "313fd0474463c12003b8c9ec",
+                  "type": "next",
+                  "target": "a692ccb84aa046aa06314c0a"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "a692ccb84aa046aa06314c0a": {
+          "type": "captureV2",
+          "nodeID": "a692ccb84aa046aa06314c0a",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_email"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "2e3162895a859924cd266140",
+                  "type": "next",
+                  "target": "89000a6b8a0ecbc87ac85f4d"
+                },
+                "else": {
+                  "id": "08f5f8ae64ea23ae65ad0d73",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "7dedd33ec972720b71dd1786": {
+          "type": "block",
+          "nodeID": "7dedd33ec972720b71dd1786",
+          "coords": [
+            1600,
+            1400
+          ],
+          "data": {
+            "name": "Lead: Email",
+            "color": "",
+            "steps": [
+              "3580e53b3e1dc826663b4d13",
+              "a692ccb84aa046aa06314c0a"
+            ]
+          }
+        },
+        "cb81e4452e8c75c470d51ebc": {
+          "type": "text",
+          "nodeID": "cb81e4452e8c75c470d51ebc",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "ce628d345cd336a1d38df286",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What city are you in?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "43a08c127cd132f8fc4805f8",
+                  "type": "next",
+                  "target": "b9769d97c2c1828c587f8482"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "b9769d97c2c1828c587f8482": {
+          "type": "captureV2",
+          "nodeID": "b9769d97c2c1828c587f8482",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_city"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "238cdcacfac6011dac24020b",
+                  "type": "next",
+                  "target": "8e1e6c6ab42e9b83a972b02b"
+                },
+                "else": {
+                  "id": "d07f305987548bddb288ad34",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "89000a6b8a0ecbc87ac85f4d": {
+          "type": "block",
+          "nodeID": "89000a6b8a0ecbc87ac85f4d",
+          "coords": [
+            1920,
+            1400
+          ],
+          "data": {
+            "name": "Lead: City",
+            "color": "",
+            "steps": [
+              "cb81e4452e8c75c470d51ebc",
+              "b9769d97c2c1828c587f8482"
+            ]
+          }
+        },
+        "c2f18f2e1f1d966d50c72a9c": {
+          "type": "text",
+          "nodeID": "c2f18f2e1f1d966d50c72a9c",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "0855b4bd1e64a025f29ead71",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "What service are you interested in? (e.g. Furnace replacement, A/C installation, Heat pump, Annual tune-up)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "ccdd5749dee117d5d4ade0a9",
+                  "type": "next",
+                  "target": "74ef656cd69ba19fbe76f60d"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "74ef656cd69ba19fbe76f60d": {
+          "type": "captureV2",
+          "nodeID": "74ef656cd69ba19fbe76f60d",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "lead_service"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "e06d7522832fced453e99f2f",
+                  "type": "next",
+                  "target": "d579459c24bd31d8dc72835c"
+                },
+                "else": {
+                  "id": "8ac65059300d73ef491f69c0",
+                  "type": "else",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "8e1e6c6ab42e9b83a972b02b": {
+          "type": "block",
+          "nodeID": "8e1e6c6ab42e9b83a972b02b",
+          "coords": [
+            2240,
+            1400
+          ],
+          "data": {
+            "name": "Lead: Service",
+            "color": "",
+            "steps": [
+              "c2f18f2e1f1d966d50c72a9c",
+              "74ef656cd69ba19fbe76f60d"
+            ]
+          }
+        },
+        "5c472ec14dda3b2eff4592c7": {
+          "type": "api",
+          "nodeID": "5c472ec14dda3b2eff4592c7",
+          "data": {
+            "name": "Save Lead",
+            "url": "https://YOUR_N8N_URL/webhook/save-hvac-lead",
+            "body": [],
+            "params": [],
+            "method": "POST",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "val": "application/json"
+              }
+            ],
+            "content": "{\n  \"name\": \"{lead_name}\",\n  \"phone\": \"{lead_phone}\",\n  \"email\": \"{lead_email}\",\n  \"city\": \"{lead_city}\",\n  \"service\": \"{lead_service}\",\n  \"source\": \"chatbot-estimate\"\n}",
+            "mappings": [],
+            "bodyType": "rawInput",
+            "selectedAction": "Make a POST Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "622821044ae78eab56f9b514",
+                  "type": "next",
+                  "target": "4de2db02f89c1b39d1f353b2"
+                },
+                "fail": {
+                  "id": "536e67ef52d24a1577b588de",
+                  "type": "fail",
+                  "target": "4de2db02f89c1b39d1f353b2"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "d579459c24bd31d8dc72835c": {
+          "type": "block",
+          "nodeID": "d579459c24bd31d8dc72835c",
+          "coords": [
+            2560,
+            1400
+          ],
+          "data": {
+            "name": "Save Lead API",
+            "color": "#2e7d32",
+            "steps": [
+              "5c472ec14dda3b2eff4592c7"
+            ]
+          }
+        },
+        "395718898ac4087e2ae2ff11": {
+          "type": "text",
+          "nodeID": "395718898ac4087e2ae2ff11",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "160702818e4014037fc1ff26",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Thank you! Our team will contact you within one business day with a free estimate. We can also help you access up to $10,000 in available rebates at no charge.\n\nIs there anything else I can help you with?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "267aed4823ea35ac5ac1d398",
+                  "type": "next",
+                  "target": "c3938912239507e6fd2e9d8e"
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "4de2db02f89c1b39d1f353b2": {
+          "type": "block",
+          "nodeID": "4de2db02f89c1b39d1f353b2",
+          "coords": [
+            2880,
+            1400
+          ],
+          "data": {
+            "name": "Lead Confirmed",
+            "color": "",
+            "steps": [
+              "395718898ac4087e2ae2ff11"
+            ]
+          }
+        },
+        "4b1f866d3d88c7c3c960a8fa": {
+          "type": "text",
+          "nodeID": "4b1f866d3d88c7c3c960a8fa",
+          "data": {
+            "name": "Text",
+            "texts": [
+              {
+                "id": "54d5536c855736a9566215de",
+                "content": [
+                  {
+                    "children": [
+                      {
+                        "text": "Thanks for contacting PolarCrest HVAC Solutions! For urgent needs call (905) 712-4480 or our 24/7 emergency line (905) 712-4499. Have a great day!"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "canvasVisibility": "preview",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "id": "dc1203d1046f30211e4971ac",
+                  "type": "next",
+                  "target": null
+                }
+              },
+              "dynamic": []
+            }
+          }
+        },
+        "c3938912239507e6fd2e9d8e": {
+          "type": "block",
+          "nodeID": "c3938912239507e6fd2e9d8e",
+          "coords": [
+            5440,
+            0
+          ],
+          "data": {
+            "name": "End",
+            "color": "",
+            "steps": [
+              "4b1f866d3d88c7c3c960a8fa"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "variableStates": {}
+}
